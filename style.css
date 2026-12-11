@@ -1,0 +1,137 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f3f6;
+  color: #222;
+  padding: 20px;
+}
+
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 24px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.summary {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.box {
+  flex: 1;
+  background: #f1f3f6;
+  padding: 12px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.box p {
+  font-size: 14px;
+  color: #555;
+}
+
+.box h2 {
+  margin-top: 4px;
+  font-size: 20px;
+}
+
+.income h2 { color: #1b8a3a; }
+.expense h2 { color: #d62828; }
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+input,
+select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+#desc { flex: 2 1 160px; }
+#amount { flex: 1 1 90px; }
+
+button {
+  padding: 10px 18px;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover { background: #1d4ed8; }
+
+.filter {
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+ul { list-style: none; }
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  background: #f9fafb;
+  border-left: 4px solid #ccc;
+  border-radius: 6px;
+}
+
+li.income { border-left-color: #1b8a3a; }
+li.expense { border-left-color: #d62828; }
+
+.info small {
+  display: block;
+  color: #777;
+  margin-top: 2px;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.delete-btn {
+  background: #e5e7eb;
+  color: #333;
+  padding: 4px 9px;
+}
+
+.delete-btn:hover {
+  background: #d62828;
+  color: #fff;
+}
+
+.empty {
+  text-align: center;
+  color: #777;
+  margin-top: 10px;
+}
+
+@media (max-width: 480px) {
+  .summary { flex-direction: column; }
+}
